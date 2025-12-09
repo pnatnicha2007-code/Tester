@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Hub | เว็บไซต์เครื่องมือคำนวณ</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1 onclick="showPage('cover-page')">⚡️ Digital Hub: Technical Utility</h1>
+            <nav id="main-nav">
+                <a href="#" onclick="showPage('cover-page')"><i class="fas fa-home"></i> หน้าแรก</a>
+                <a href="#" onclick="showPage('resistor-page')"><i class="fas fa-microchip"></i> ตัวต้านทาน</a>
+                <a href="#" onclick="showPage('temp-page')"><i class="fas fa-thermometer-half"></i> อุณหภูมิ</a>
+                <a href="#" onclick="showPage('total-resistance-page')"><i class="fas fa-project-diagram"></i> ความต้านทานรวม</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="cover-page" class="page-section active">
+            <div class="glass-card full-center">
+                <h2>ยินดีต้อนรับสู่ Digital Hub: แพลตฟอร์มคำนวณพื้นฐานทางอิเล็กทรอนิกส์</h2>
+                <p>เลือกเครื่องมือที่ต้องการใช้งานด้านล่างนี้ เพื่อเข้าสู่หน้าการคำนวณ</p>
+                <div class="tool-grid">
+                    
+                    <div class="tool-card hover-effect" onclick="showPage('resistor-page')">
+                        <img src="data:image/jpeg;base64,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" alt="Resistor Icon" class="tool-icon">
+                        <h3>เครื่องคำนวณรหัสสีตัวต้านทาน</h3>
+                        <p>แปลงแถบสีเป็นค่าความต้านทานที่แม่นยำ</p>
+                    </div>
+
+                    <div class="tool-card hover-effect" onclick="showPage('temp-page')">
+                        <img src="data:image/jpeg;base64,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" alt="Temperature Icon" class="tool-icon">
+                        <h3>เครื่องแปลงหน่วยอุณหภูมิ</h3>
+                        <p>แปลงหน่วยระหว่าง เซลเซียส, ฟาเรนไฮต์, เคลวิน, แรนไคน์</p>
+                    </div>
+
+                    <div class="tool-card hover-effect" onclick="showPage('total-resistance-page')">
+                        <img src="data:image/jpeg;base64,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" alt="Circuit Icon" class="tool-icon">
+                        <h3>เครื่องคำนวณความต้านทานรวม</h3>
+                        <p>คำนวณค่าต้ารทานรวมในวงจรอนุกรมและขนาน</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="resistor-page" class="page-section">
+            <div class="glass-card">
+                <h2><i class="fas fa-microchip"></i> เครื่องคำนวณรหัสสีตัวต้านทาน</h2>
+                
+                <div class="tool-controls">
+                    <label>เลือกประเภทแถบสี:</label>
+                    <select id="resistor-band-mode" onchange="toggleResistorMode(this.value)">
+                        <option value="4">4 แถบ (ตัวเลข-ตัวเลข-ตัวคูณ-คลาดเคลื่อน)</option>
+                        <option value="5">5 แถบ (ตัวเลข-ตัวเลข-ตัวเลข-ตัวคูณ-คลาดเคลื่อน)</option>
+                    </select>
+                </div>
+
+                <div id="resistor-ui-container">
+                    </div>
+
+                <div class="result-box glass-result">
+                    <p><strong>ค่าความต้านทานรวม:</strong> <span id="resistor-result">0 Ω</span></p>
+                    <p id="resistor-tolerance-result"></p>
+                </div>
+                
+                <div id="resistor-bands-display" class="resistor-preview">
+                    </div>
+            </div>
+
+            <div class="glass-card knowledge-section">
+                <h3>📖 ความรู้เพิ่มเติม: รหัสสีตัวต้านทาน</h3>
+                <p>ตัวต้านทาน (Resistor) เป็นอุปกรณ์พื้นฐานที่ใช้ในการจำกัดการไหลของกระแสไฟฟ้าในวงจรไฟฟ้า โดยรหัสสี (Color Code) ที่อยู่บนตัวต้านทานเป็นมาตรฐานสากลที่ใช้ระบุค่าความต้านทานและค่าความคลาดเคลื่อน (Tolerance) ของตัวต้านทานนั้นๆ การทำความเข้าใจรหัสสีเป็นสิ่งสำคัญในการเลือกใช้ตัวต้านทานให้ถูกต้อง [attachment_0](attachment) </p>
+                <ul>
+                    <li>**4 แถบ:** 2 แถบแรกคือค่าตัวเลข, แถบที่ 3 คือตัวคูณ, แถบที่ 4 คือความคลาดเคลื่อน</li>
+                    <li>**5 แถบ:** 3 แถบแรกคือค่าตัวเลข, แถบที่ 4 คือตัวคูณ, แถบที่ 5 คือความคลาดเคลื่อน มักใช้กับตัวต้านทานความแม่นยำสูง (Precision Resistors)</li>
+                    <li>**6 แถบ:** เหมือน 5 แถบ แต่แถบสุดท้ายระบุค่าสัมประสิทธิ์อุณหภูมิ (Temperature Coefficient)</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="temp-page" class="page-section">
+            <div class="glass-card">
+                <h2><i class="fas fa-thermometer-half"></i> เครื่องแปลงหน่วยอุณหภูมิ</h2>
+                
+                <div class="input-group">
+                    <label for="temp-value">ค่าอุณหภูมิ:</label>
+                    <input type="number" id="temp-value" value="0" step="0.1" oninput="convertTemperature()" class="glass-input">
+                </div>
+                <div class="input-group">
+                    <label for="temp-unit">หน่วยตั้งต้น:</label>
+                    <select id="temp-unit" onchange="convertTemperature()" class="glass-input">
+                        <option value="C">เซลเซียส (°C)</option>
+                        <option value="F">ฟาเรนไฮต์ (°F)</option>
+                        <option value="K">เคลวิน (K)</option>
+                        <option value="R">แรนไคน์ (°R)</option>
+                    </select>
+                </div>
+
+                <div class="result-box glass-result">
+                    <p><strong>ผลลัพธ์การแปลง:</strong></p>
+                    <ul id="temp-results">
+                        <li><i class="fas fa-square" style="color:#00bfff;"></i> เซลเซียส (°C): <span id="res-C">0.00</span></li>
+                        <li><i class="fas fa-square" style="color:#ff4500;"></i> ฟาเรนไฮต์ (°F): <span id="res-F">32.00</span></li>
+                        <li><i class="fas fa-square" style="color:#9400d3;"></i> เคลวิน (K): <span id="res-K">273.15</span></li>
+                        <li><i class="fas fa-square" style="color:#1e90ff;"></i> แรนไคน์ (°R): <span id="res-R">491.67</span></li>
+                    </ul>
+                </div>
+
+                <div class="thermometer-container">
+                    <div class="thermometer" id="therm-C" title="C">°C</div>
+                    <div class="thermometer" id="therm-F" title="F">°F</div>
+                    <div class="thermometer" id="therm-K" title="K">K</div>
+                    <div class="thermometer" id="therm-R" title="R">°R</div>
+                </div>
+
+            </div>
+
+            <div class="glass-card knowledge-section">
+                <h3>📖 ความรู้เพิ่มเติม: การแปลงหน่วยอุณหภูมิ</h3>
+                <p>การแปลงหน่วยอุณหภูมิเป็นทักษะพื้นฐานทางเทคนิค โดยเฉพาะอย่างยิ่งในการทำงานกับเซนเซอร์ (Sensors) และการคำนวณทางอุณหพลศาสตร์ (Thermodynamics) แต่ละหน่วยมีจุดอ้างอิงและช่วงการใช้งานที่แตกต่างกัน [attachment_1](attachment)</p>
+                <ul>
+                    <li>**เซลเซียส (Celsius, °C):** อ้างอิงจากจุดเยือกแข็ง (0°C) และจุดเดือด (100°C) ของน้ำ</li>
+                    <li>**ฟาเรนไฮต์ (Fahrenheit, °F):** ใช้ในสหรัฐอเมริกาและบางประเทศ</li>
+                    <li>**เคลวิน (Kelvin, K):** หน่วยวัดในระบบ SI อ้างอิงจากศูนย์สัมบูรณ์ (Absolute Zero)</li>
+                    <li>**แรนไคน์ (Rankine, °R):** มาตราส่วนอุณหภูมิสัมบูรณ์ของฟาเรนไฮต์</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="total-resistance-page" class="page-section">
+            <div class="glass-card">
+                <h2><i class="fas fa-project-diagram"></i> เครื่องคำนวณความต้านทานรวม</h2>
+                
+                <div class="input-group">
+                    <label for="circuit-type">ประเภทวงจร:</label>
+                    <select id="circuit-type" onchange="calculateTotalResistance()" class="glass-input">
+                        <option value="series">อนุกรม (Series)</option>
+                        <option value="parallel">ขนาน (Parallel)</option>
+                    </select>
+                </div>
+                
+                <p>ช่องใส่ค่าตัวต้านทาน (ใส่ค่าเป็นหน่วยโอห์ม):</p>
+                <div id="resistor-inputs">
+                    </div>
+
+                <div class="action-buttons">
+                    <button class="glass-button hover-effect" onclick="addResistorInput()"><i class="fas fa-plus"></i> เพิ่ม </button>
+                    <button class="glass-button hover-effect" onclick="removeResistorInput()"><i class="fas fa-minus"></i> ลบ </button>
+                </div>
+
+                <div class="result-box glass-result">
+                    <p><strong>ความต้านทานรวม (Rรวม):</strong> <span id="total-resistance-result">0 Ω</span></p>
+                </div>
+            </div>
+
+            <div class="glass-card knowledge-section">
+                <h3>📖 ความรู้เพิ่มเติม: วงจรอนุกรมและขนาน</h3>
+                <p>การต่อตัวต้านทานในวงจรไฟฟ้าแบ่งออกเป็นสองรูปแบบหลัก ซึ่งให้ผลลัพธ์ของความต้านทานรวมที่แตกต่างกัน:</p>
+                <div class="circuit-info-grid">
+                    <div>
+                        <h4>วงจรอนุกรม (Series)</h4>
+                        <p>การต่อแบบเรียงกัน Rรวม มีค่าเพิ่มขึ้น</p>
+                        Rรวม = R_1 + R_2 + ... + R_n..
+                    </div>
+                    <div>
+                        <h4>วงจรขนาน (Parallel)</h4>
+                        <p>การต่อแบบคร่อมกัน Rรวม มีค่าน้อยกว่าตัวต้านทานที่มีค่าน้อยที่สุด</p>
+                        1/Rรวม = 1/R_1 + 1/R_2 + ... + 1/R_n
+                    </div>
+                </div>
+            </div>
+            
+            <section id="feedback" class="glass-card knowledge-section">
+                <h3>ประเมินและแสดงความคิดเห็น</h3>
+                <p>กรุณาให้คะแนนและแสดงความคิดเห็นเพิ่มเติมผ่าน Google Form เพื่อการปรับปรุงโครงงาน</p>
+                <a href="[แทนที่ด้วยลิงก์ Google Form ของคุณ]" target="_blank" class="glass-button button-link hover-effect"><i class="fas fa-poll"></i> ให้คะแนนและแสดงความคิดเห็น</a>
+            </section>
+        </section>
+    </main>
+
+    <footer>
+        <p>โครงงาน Digital Hub: Technical Utility Website | จัดทำโดย นายปัณณวัฒน์ ฤกษ์ใหญ่ ปวช.3 เทคโนโลยีคอมพิวเตอร์ | วิทยาลัยเทคนิคอุบลราชธานี</p>
+    </footer>
+
+    <script src="default.js"></script>
+</body>
+</html>
+<script src="default.js"></script>
